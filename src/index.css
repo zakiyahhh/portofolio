@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply bg-stoneEditorial-light text-slateInk font-sans antialiased selection:bg-terracotta/20 selection:text-terracotta transition-colors duration-300 dark:bg-stoneEditorial-dark dark:text-slateInk-darkText;
+    }
+}
+
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-up {
+    animation: fadeSlideUp 0.25s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
