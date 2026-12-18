@@ -213,7 +213,8 @@ const PROJECTS = [
 const CERTIFICATES = [
   {
     year: "2025",
-    title: "Studi Independen Bersertifikat (SIB) Batch 7 : Full Stack Web Debelopment",
+    title:
+      "Studi Independen Bersertifikat (SIB) Batch 7 : Full Stack Web Debelopment",
     issuer: "VOCASIA Tech Academy",
     logo: "/logo-vocasia.png",
     url: "https://drive.google.com/drive/folders/1zLUHzGA_-x046fy-QzelW-YP5H0KoCIO?usp=drive_link",
@@ -584,7 +585,7 @@ export default function App() {
                 (section) => (
                   <a
                     key={section}
-                    href={`#\${section}`}
+                    href={`#${section}`}
                     onClick={() => setMobileMenuOpen(false)}
                     className="rounded-lg px-3 py-2 text-sm font-medium capitalize hover:bg-stoneEditorial-subtle dark:hover:bg-stoneEditorial-darkSubtle"
                   >
@@ -598,7 +599,10 @@ export default function App() {
       </header>
       <main id="top" className="mx-auto max-w-6xl px-4 sm:px-6">
         {/* 1. HERO SECTION */}
-        <section className="flex flex-col items-center gap-6 border-b border-slateInk/10 py-10 sm:py-14 md:flex-row md:items-start md:gap-9 dark:border-white/10">
+        <section
+          id="about"
+          className="scroll-mt-20 flex flex-col items-center gap-6 border-b border-slateInk/10 py-10 sm:py-14 md:flex-row md:items-start md:gap-9 dark:border-white/10"
+        >
           {/* Kolom Kiri: Foto Bulat Lebih Ringkas + Badge Status Mini */}
           <div className="flex shrink-0 flex-col items-center gap-2.5">
             <div className="relative">
@@ -639,7 +643,11 @@ export default function App() {
             </p>
 
             <p className="mt-2.5 w-full text-sm leading-relaxed text-slateInk-muted dark:text-slateInk-darkMuted">
-              Informatics Engineering graduate from ITERA passionate about web development and UI/UX design, with internship experience as a UI/UX Designer. Skilled in HTML, CSS, JavaScript, React.js, and Laravel. Analytical, adaptable, and collaborative, driven to continuously learn and build impactful digital solutions.
+              Informatics Engineering graduate from ITERA passionate about web
+              development and UI/UX design, with internship experience as a
+              UI/UX Designer. Skilled in HTML, CSS, JavaScript, React.js, and
+              Laravel. Analytical, adaptable, and collaborative, driven to
+              continuously learn and build impactful digital solutions.
             </p>
 
             {/* Info Lokasi & Email Ringkas */}
@@ -671,7 +679,7 @@ export default function App() {
               {/* Email + Salin */}
               <button
                 type="button"
-                onClick={() => copyEmail('hero')}
+                onClick={() => copyEmail("hero")}
                 className="flex items-center gap-1 transition hover:text-terracotta"
               >
                 <svg
@@ -791,13 +799,16 @@ export default function App() {
               </div>
               <ul className="mt-3 list-disc space-y-1.5 pl-4 text-xs leading-relaxed text-slateInk-muted sm:text-sm dark:text-slateInk-darkMuted">
                 <li>
-                  Designed responsive desktop and mobile UI/UX for a school attendance system in Figma (admin, teacher, and parent views).
+                  Designed responsive desktop and mobile UI/UX for a school
+                  attendance system in Figma (admin, teacher, and parent views).
                 </li>
                 <li>
-                  Produced supporting visual assets using Canva and assisted with design refinements.
+                  Produced supporting visual assets using Canva and assisted
+                  with design refinements.
                 </li>
                 <li>
-                  Supported daily team operations and additional tasks to improve overall workflow efficiency.
+                  Supported daily team operations and additional tasks to
+                  improve overall workflow efficiency.
                 </li>
               </ul>
             </div>
@@ -819,19 +830,24 @@ export default function App() {
               </div>
               <ul className="mt-3 list-disc space-y-1.5 pl-4 text-xs leading-relaxed text-slateInk-muted sm:text-sm dark:text-slateInk-darkMuted">
                 <li>
-                  Assisted the lecturer with class coordination, material management, and student scheduling.
+                  Assisted the lecturer with class coordination, material
+                  management, and student scheduling.
                 </li>
                 <li>
-                  Guided students in IT project planning, scheduling, and management concepts.
+                  Guided students in IT project planning, scheduling, and
+                  management concepts.
                 </li>
                 <li>
-                  Supported the preparation and evaluation of student assignments and projects.
+                  Supported the preparation and evaluation of student
+                  assignments and projects.
                 </li>
                 <li>
-                  Advised students on using project management tools and methodologies.
+                  Advised students on using project management tools and
+                  methodologies.
                 </li>
                 <li>
-                  Ensured smooth learning operations and coordination throughout the semester.
+                  Ensured smooth learning operations and coordination throughout
+                  the semester.
                 </li>
               </ul>
             </div>
@@ -858,9 +874,7 @@ export default function App() {
                 <li>
                   Assisted with lab assignments and code-writing practices.
                 </li>
-                <li>
-                  Evaluated lab work and delivered feedback.
-                </li>
+                <li>Evaluated lab work and delivered feedback.</li>
                 <li>
                   Supported smooth operations throughout practicum sessions.
                 </li>
@@ -884,16 +898,19 @@ export default function App() {
               </div>
               <ul className="mt-3 list-disc space-y-1.5 pl-4 text-xs leading-relaxed text-slateInk-muted sm:text-sm dark:text-slateInk-darkMuted">
                 <li>
-                  Assisted the lecturer in conducting lab sessions for the Object-Oriented Programming course.
+                  Assisted the lecturer in conducting lab sessions for the
+                  Object-Oriented Programming course.
                 </li>
                 <li>
-                  Guided students during practicum activities and helped answer questions related to the course material.
+                  Guided students during practicum activities and helped answer
+                  questions related to the course material.
                 </li>
                 <li>
                   Provided mentorship and support in completing lab assignments.
                 </li>
                 <li>
-                  Helped ensure practicum activities ran smoothly in the laboratory.
+                  Helped ensure practicum activities ran smoothly in the
+                  laboratory.
                 </li>
               </ul>
             </div>
@@ -1090,7 +1107,10 @@ export default function App() {
         </section>
 
         {/* CERTIFICATES SECTION */}
-        <section id="certificates" className="border-b border-slateInk/10 py-10 sm:py-14 dark:border-white/10">
+        <section
+          id="certificates"
+          className="border-b border-slateInk/10 py-10 sm:py-14 dark:border-white/10"
+        >
           <div className="mb-6">
             <h2 className="text-xl font-bold tracking-tight text-slateInk sm:text-2xl dark:text-slateInk-darkText">
               Certificates
@@ -1205,7 +1225,6 @@ export default function App() {
           </div>
         </section>
       </main>
-
       {/* FOOTER */}
       <footer className="border-t border-slateInk/10 py-6 dark:border-white/10">
         <div className="mx-auto flex max-w-5xl items-center justify-between px-4 text-xs text-slateInk-muted sm:px-6 dark:text-slateInk-darkMuted">
@@ -1213,7 +1232,6 @@ export default function App() {
           <span className="font-mono">Fullstack Web Developer</span>
         </div>
       </footer>
-
       {/* TOAST NOTIFICATION */}
       <div
         role="status"
